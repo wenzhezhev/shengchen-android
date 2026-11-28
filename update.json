@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
-  "changelog": "修复定位上传：每台设备可选发送端/接收端，启动自动刷新坐标；更新改走仓库 update.json",
-  "apkSha256": "f33ec51543c0eba2aca444904797af83efcdec5d58d3657e792112820be64d3a"
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "changelog": "撤回本机角色设置（App 本身即发送端）；接收端补每次启动自动上传坐标",
+  "apkSha256": "b25ce297a81fe2712ce106a53e87097802b10b4d58ef7d48cc1fb970438655ea"
 }
